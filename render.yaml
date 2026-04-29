@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: scholarpath
+    runtime: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: SCRAPE_SECRET
+        sync: false
