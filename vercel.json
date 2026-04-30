@@ -4,3 +4,12 @@
     "SCRAPE_SECRET": "NigeriaScholar2025"
   }
 }
+
+{
+  "crons": [
+    {
+      "path": "/api/scrape?key=NigeriaScholar2025",
+      "schedule": "0 5 * * *"
+    }
+  ]
+}
