@@ -1,1 +1,6 @@
-NigeriaScholar2025
+{
+  "version": 2,
+  "env": {
+    "SCRAPE_SECRET": "NigeriaScholar2025"
+  }
+}
